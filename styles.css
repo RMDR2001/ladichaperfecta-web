@@ -1,0 +1,19 @@
+:root {
+  --color-principal: #1f2a44;
+  --color-acento: #c9a227;
+  --color-fondo: #faf7f0;
+  --color-texto: #333333;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-principal);
+  font-family: "Cormorant Garamond", serif;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: "Lato", sans-serif;
+}

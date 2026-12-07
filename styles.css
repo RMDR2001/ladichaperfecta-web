@@ -5,6 +5,12 @@
   --color-texto: #333333;
 }
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 h1,
 h2,
 h3 {
@@ -16,4 +22,53 @@ body {
   background-color: var(--color-fondo);
   color: var(--color-texto);
   font-family: "Lato", sans-serif;
+}
+
+header {
+  background-color: var(--color-principal);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+}
+
+header h1 {
+  color: var(--color-fondo);
+}
+
+header nav {
+  display: flex;
+  gap: 1rem;
+}
+
+header nav a {
+  color: var(--color-fondo);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  color: var(--color-acento);
+}
+
+#inicio {
+  text-align: center;
+  padding: 80px 32px;
+}
+
+#inicio a {
+  background-color: var(--color-acento);
+  color: var(--color-principal);
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+#inicio h2 {
+  margin-bottom: 16px;
+}
+
+#inicio p {
+  margin-bottom: 24px;
 }
